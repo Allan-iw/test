@@ -8,3 +8,10 @@ Purpose: Learning Git and GitHub
 - Git basics
 - GitHub repositories
 - Version control
+
+## My First Feature
+
+This is my first Git branch.
+
+Developer: Allan
+Status: In Progress
